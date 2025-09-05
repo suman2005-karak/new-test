@@ -1,0 +1,59 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #7288a3;
+    margin: 0;
+    padding: 0;
+}
+.remove-btn {
+    padding: 2px 8px;
+    font-size: 0.8em;
+    background-color: #dc3545;
+    border-radius: 3px;
+    margin-left: 10px;
+}
+
+.remove-btn:hover {
+    background-color: #b52a37;
+}
+.container {
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color:  #acd8d6;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+}
+
+.section {
+    margin: 20px 0;
+    padding: 15px;
+    border: 1px solid #514f4f;
+    border-radius: 5px;
+}
+
+h2 {
+    color: #555;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #218838;
+}
+
+.confirm-button {
+    text-align: center;
+    margin-top: 20px;
+}

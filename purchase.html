@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Supermarket Purchase Phase</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js"></script>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Purchase Phase</h1>
+
+        <div class="section">
+            <h2>Select Products</h2>
+            <p>Select your desired products from our catalog.</p>
+
+            <button onclick="showPopup()">Select Product</button>
+        </div>
+
+        <div class="section">
+            <h2> View Cart and Edit Item</h2>
+            <p>Review your cart and modify items as needed.</p>
+                  <ul id="cartList">
+        </ul>
+            <button onclick="alert('Item edited!')">Edit Item</button>
+        </div>
+
+        
+                
+                <div class="section">
+                    <h2> View Cart and Edit Item</h2>
+                    <p>Review your cart and modify items as needed.</p>
+                    <ul id="cartList">
+                    </ul>
+                     <span id="totalPrice" style="font-weight:bold; margin-right:20px;">Total: 0 RS</span>
+                    <button onclick="alert('Item edited!')">Edit Item</button>
+                </div>
+        
+                <!-- New Payment Method Section -->
+                <div class="section">
+                    <h2>Payment Method</h2>
+                    <p>Select your preferred payment method:</p>
+                    <label><input type="radio" name="payment" value="credit" checked> Credit Card</label><br>
+                    <label><input type="radio" name="payment" value="debit"> Debit Card(extra 10% off)</label><br>
+                    <label><input type="radio" name="payment" value="upi"> UPI</label><br>
+                    <label><input type="radio" name="payment" value="cod"> Cash on Delivery</label>
+                </div>
+                           
+                
+                    <!-- Place this after all .section divs, just before </div> of .container -->
+                    <div class="confirm-button">
+                        <button onclick="alert('Purchase order confirmed!')">Proceed to pay</button>
+                    </div>
+                </div>
+                
+        
+    </div>
+    
+    <!-- Popup Card -->
+    <div id="popup"
+        style="display:none; position:fixed; top:0; left:0; width:100vw; height:100vh; background:rgba(0,0,0,0.5); justify-content:center; align-items:center;">
+        <div style="background:#fff; padding:30px; border-radius:10px; min-width:300px; max-width:90vw;">
+            <h3>Product Details</h3>
+                   
+        <ul id="popupList" style="list-style:none; padding:0;">
+            <li><label><input type="checkbox" value="Chocolate - 10 RS" data-name="Chocolate" data-price="10"> Chocolate - 10 RS</label></li>
+            <li><label><input type="checkbox" value="Biscuit -  30 RS" data-name="Biscuit" data-price="30"> Biscuit - 30 RS</label></li>
+            <li><label><input type="checkbox" value="Soup -  38.7 RS" data-name="Soup" data-price="38.7"> Soup - 38.7 RS</label></li>
+            <li><label><input type="checkbox" value="Milk -  35 RS" data-name="Milk" data-price="35"> Milk - 35 RS</label></li>
+            <li><label><input type="checkbox" value="Juice -  10.92 RS" data-name="Juice" data-price="10.92"> Juice - 10.92 RS</label></li>
+        </ul>
+        <button onclick="addSelectedToCart()">Add to Cart</button>
+        <button onclick="closePopup()">Close</button>
+       
+        </div>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,65 @@
+
+:root{
+    --main-color: #3498db;}
+    
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+header{
+    background: var(--main-color);
+    height: 5vh;
+    /* background-color:black; */
+    border : 1px solid ;
+}
+body {
+    background-image: url('sk.jpg'); 
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 100vh;
+}
+.container{
+  min-height: calc(100vh-5vh-0vh)   ;    
+}
+.welcome-message{
+    text-align: center;
+    font-size: 24px;
+    margin-top: 297px;
+    color: #e2d6d6;
+    text-align: center;
+}
+.button-link a {
+    display: inline-block;
+    padding: 5px 10px;
+    background-color: #007bff;
+    color: #fff;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.2s;
+    margin-top: -10px;;
+}
+
+.button-link a:hover {
+    background-color: #0056b3;
+}
+nav ul li{
+    list-style: none;
+    display: inline-block;
+    padding: 20px;
+    color: white;
+    padding: 9px;
+}
+nav{
+    display: flex;
+    background-color: #81573b;
+}
+nav ul li a{
+    color: white;
+    text-decoration: none;
+}
